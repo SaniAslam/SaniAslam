@@ -1,4 +1,11 @@
+<
+---
+
 <div align="center">
+
+# ✧ Explore my universe
+
+div align="center">
 
 <img src="6e46cdd3-50e8-4300-9d53-1025c7a4fd66.gif" alt="ASLAM SANI" width="100%"/>
 
@@ -10,11 +17,6 @@
 
 </div>
 
----
-
-<div align="center">
-
-# ✧ Explore my universe
 
 [![Explore my portfolio](btn-portfolio.svg)](https://saniaslam.github.io/)
 
