@@ -10,7 +10,7 @@
 
 ---
 
-## ❀ A little about me
+## ❀ A little about me ❀
 
 I'm a developer who enjoys bringing ideas to life through code and creativity.
 
@@ -20,9 +20,9 @@ I love exploring new technologies, building useful experiences and paying attent
 
 ---
 
-## ✧ Selected creations
+## ✧ Selected creations ✧
 
-### ☾ YoRH-IA | Chat Bot
+### ☾ YoRH-IA | Chat Bot ☾
 
 ![Artificial Intelligence](tag-ai.svg)
 
@@ -30,7 +30,7 @@ An interactive chatbot project exploring conversational experiences and the inte
 
 [![Explore project](btn-project.svg)](https://github.com/SaniAslam/YoRH-IA-code)
 
-### ✦ Tenki | Weather Dashboard
+### ✦ Tenki | Weather Dashboard ✦
 
 ![Weather & Visualization](tag-weather.svg)
 
@@ -40,7 +40,7 @@ A weather dashboard project focused on presenting weather information through a 
 
 ---
 
-## ❋ Languages & technologies
+## ❋ Languages & technologies ❋
 
 *The tools I use to bring my ideas to life.*
 
@@ -57,7 +57,7 @@ A weather dashboard project focused on presenting weather information through a 
 
 <div align="center">
 
-## 𖤣 Beyond the code
+## 𖤣 Beyond the code 𖤣
 
 *Creativity is also about the details.*
 
