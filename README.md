@@ -63,12 +63,6 @@ A weather dashboard project focused on presenting weather information through a 
 
 [![Visit my portfolio](btn-visit.svg)](https://saniaslam.github.io/)
 
----
-
-## ◼ Contributions ◼
-
-![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=SaniAslam&bg_color=000000&color=F0EEE6&line=F0EEE6&point=FFFFFF&area=true&area_color=F0EEE6&hide_border=true&radius=0&custom_title=Contributions&title_color=F0EEE6)
-
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=000000&height=100&section=footer)
 
 </div>
