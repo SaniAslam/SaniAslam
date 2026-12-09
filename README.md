@@ -5,9 +5,6 @@
 <img src="6e46cdd3-50e8-4300-9d53-1025c7a4fd66.gif" alt="ASLAM SANI" width="100%"/>
 
 [![Explore my portfolio](btn-portfolio.svg)](https://saniaslam.github.io/)
-
-<br/>
-
 ![Typing](https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=3500&pause=1500&color=D9D6CC&center=true&vCenter=true&width=600&lines=Glory+to+mankind.;Everything+that+lives+is+designed+to+end.;Is+this+a+curse%3F+Or+some+kind+of+punishment%3F;Emotions+are+prohibited.)
 
 </div>
