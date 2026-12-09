@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✧ Welcome to my profile
+# ✧ Welcome to my profile ✧ 
 
 <img src="6e46cdd3-50e8-4300-9d53-1025c7a4fd66.gif" alt="ASLAM SANI" width="100%"/>
 
