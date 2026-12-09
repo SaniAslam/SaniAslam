@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="banner-developpeur.gif" alt="ASLAM SANI - Développeur" width="100%"/>
-
-# 𖤣 Welcome to my garden
-
-### 𖤣 . 𖥧 . 𖡼 . ⚘
+<img src="6e46cdd3-50e8-4300-9d53-1025c7a4fd66.gif" alt="ASLAM SANI" width="100%"/>
 
 *Somewhere between creativity, code and imagination.*
 
@@ -82,10 +78,6 @@ A weather dashboard project focused on presenting weather information through a 
 *Creativity is also about the details.*
 
 ![Inspired by NieR: Automata](tag-nier.svg)
-
-### A flower takes time to bloom.
-
-*Thank you for visiting my little garden.*
 
 [![Visit my portfolio](btn-visit.svg)](https://saniaslam.github.io/)
 
